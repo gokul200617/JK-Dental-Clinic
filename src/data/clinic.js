@@ -16,7 +16,7 @@ export const clinic = {
   contact: {
     phone: '+919741123535', // used for the tel: link (international format, no spaces)
     phoneDisplay: '97411 23535', // shown on the page
-    mapsUrl: null, // e.g. a Google Maps share link
+    mapsUrl: 'https://share.google/m8qPeWYgzwl4FV2Ty', // Google Maps share link supplied by the client
   },
 
   // Contact-section photos. Keep false until the client confirms the exterior/signage is current:
