@@ -10,7 +10,7 @@ export const treatmentCategories = [
     items: [
       { name: 'Preadjusted Edgewise', description: 'A fixed-brace system used to guide teeth gradually into better alignment.' },
       { name: 'Self Ligating Brackets', description: 'Braces with built-in clips that hold the wire, without the need for elastic ties.' },
-      { name: 'Clear Aligners', description: 'Removable, transparent trays (Invisalign-style aligners) used to move teeth step by step.' },
+      { name: 'Invisalign Aligners', description: 'Removable, transparent Invisalign trays used to move teeth step by step.' },
     ],
   },
   {

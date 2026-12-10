@@ -42,7 +42,6 @@ export default function Footer() {
             {clinic.address.lines.map((l) => (
               <span key={l}>{l}</span>
             ))}
-            <span className="footer__landmark">{clinic.address.landmark}</span>
           </address>
           <div className="footer__actions">
             <ContactAction kind="phone" className="btn btn--ghost" />

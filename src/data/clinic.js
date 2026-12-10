@@ -6,11 +6,10 @@ export const clinic = {
   // TODO(client): verify address.
   address: {
     lines: ['388.5th Main, Coffee Board Layout', 'Hebbal Kempapura', 'Bengaluru, Karnataka'],
-    landmark: "Above Brahmin's Kitchen",
   },
 
   // Only the confirmed schedule is shown. Sunday is not listed, so it is omitted.
-  hours: [{ days: 'Monday – Saturday', slots: ['10:00 AM – 1:00 PM', '1:30 PM – 8:30 PM'] }],
+  hours: [{ days: 'Monday – Saturday', slots: ['10:00 AM – 1:30 PM', '5:00 PM – 8:00 PM'] }],
 
   // Set these to enable the actions. While null, buttons render as disabled "pending" states.
   contact: {

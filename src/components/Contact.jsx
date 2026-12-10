@@ -26,7 +26,6 @@ export default function Contact() {
                 <span key={l}>{l}</span>
               ))}
             </address>
-            <p className="contact__landmark">Landmark: {clinic.address.landmark}</p>
 
             {clinic.photos.showExterior && (
               <div className="contact__photos">

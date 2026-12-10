@@ -80,9 +80,9 @@ export const images = {
       before: { src: '/assets/treatments/laser-before.jpg', alt: 'Illustration: a dental laser tip treating the gum line', label: 'Before', ratio: '600 / 162' },
       after: { src: '/assets/treatments/laser-after.jpg', alt: 'Illustration: an even gum line after laser treatment', label: 'After', ratio: '600 / 162' },
     },
-    'Clear Aligners': {
-      before: { src: '/assets/treatments/clear-aligners-before.jpg', alt: 'Side view of a smile before clear aligner treatment, with a gap between the upper teeth', label: 'Before', ratio: '895 / 445' },
-      after: { src: '/assets/treatments/clear-aligners-after.jpg', alt: 'The same smile after clear aligner treatment, with the gap closed', label: 'After', ratio: '895 / 445' },
+    'Invisalign Aligners': {
+      before: { src: '/assets/treatments/clear-aligners-before.jpg', alt: 'Side view of a smile before Invisalign treatment, with a gap between the upper teeth', label: 'Before', ratio: '895 / 445' },
+      after: { src: '/assets/treatments/clear-aligners-after.jpg', alt: 'The same smile after Invisalign treatment, with the gap closed', label: 'After', ratio: '895 / 445' },
     },
     'Cosmetic Dentistry': {
       before: { src: '/assets/treatments/cosmetic-before.jpg', alt: 'Upper front teeth prepared for crowns, with worn and discoloured tooth stumps', label: 'Before', ratio: '895 / 445' },
