@@ -27,13 +27,15 @@ export const images = {
   // (the wall logo is not yet confirmed as current).
   gallery: [
     {
-      src: '/assets/clinic/reception.jpg',
-      alt: 'Reception desk with a white "Smile" sign and a small decorative burner on top',
+      // Source: client-photos/28-entrance-reception.png (landscape). Focal point keeps the open door
+      // and the reception desk inside, with part of the window.
+      src: '/assets/clinic/entrance.jpg',
+      alt: 'Clinic entrance with wood-panelled walls, an open glass door showing the reception desk inside, and flower pots by the window',
       label: 'Reception',
       ratio: '3 / 4',
       ratioMobile: '4 / 5',
-      position: '50% 100%',
-      positionMobile: '50% 100%',
+      position: '28% 50%',
+      positionMobile: '28% 50%',
     },
     {
       src: '/assets/clinic/treatment-room.jpg',
