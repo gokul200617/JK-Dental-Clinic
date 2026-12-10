@@ -1,7 +1,6 @@
 // Doctor profiles. `photo` is optional: omit it and the profile renders text-only (no empty image column).
 // Experience is intentionally omitted: Practo figures conflict with the clinic listing.
 // TODO(client): confirm years of experience, then add an `experience` field and render it.
-// TODO(client): supply an identified headshot for Dr. Mamatha J, then add a `photo` entry like Dr. Anitha's.
 export const doctors = [
   {
     id: 'mamatha',
@@ -13,6 +12,16 @@ export const doctors = [
       { degree: 'MDS – Orthodontics', institution: 'Krishnadevaraya College of Dental Sciences and Hospital, Bangalore', year: '2011' },
     ],
     awards: [],
+    // Source: client-photos/27-dr-mamatha-portrait.png, cropped to 4:5.
+    photo: {
+      src: '/assets/doctors/dr-mamatha.jpg',
+      alt: 'Portrait of Dr. Mamatha J',
+      label: 'Portrait',
+      ratio: '4 / 5',
+      ratioMobile: '4 / 5',
+      position: '35% 30%',
+      positionMobile: '35% 30%',
+    },
   },
   {
     id: 'anitha',
