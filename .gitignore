@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+
+# Not needed for the site: original client photos and screenshots for the client
+client-photos/
+outputs/

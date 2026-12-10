@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: update to the final production domain
+Sitemap: https://my-dentist.pages.dev/sitemap.xml
